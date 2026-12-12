@@ -1,7 +1,11 @@
+
 streamlit
 sentence-transformers
-transformers
-torch
-faiss-cpu
 scikit-learn
-pytest
+numpy
+pandas
+torch
+fastapi
+uvicorn[standard]
+python-dotenv
+groq

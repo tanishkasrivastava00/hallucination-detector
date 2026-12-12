@@ -1,0 +1,38 @@
+[
+  {
+    "id": "KB-001",
+    "source": "UNESCO World Heritage Centre \u2014 Paris, Banks of the Seine",
+    "date": "2024-01-15",
+    "text": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France. Constructed from 1887 to 1889 as the centerpiece of the 1889 World's Fair, it was officially completed and inaugurated on 31 March 1889. The tower is 330 metres (1,083 ft) tall, including its broadcast antenna."
+  },
+  {
+    "id": "KB-002",
+    "source": "NASA Solar System Exploration \u2014 Mars Overview",
+    "date": "2025-05-10",
+    "text": "Mars is the fourth planet from the Sun and the second-smallest planet in the Solar System. Mars has two small, irregularly shaped moons: Phobos and Deimos. A day on Mars takes 24.6 hours, and one orbit around the Sun takes 687 Earth days."
+  },
+  {
+    "id": "KB-003",
+    "source": "Python Software Foundation \u2014 History & Documentation",
+    "date": "2025-10-01",
+    "text": "Python is a high-level, general-purpose programming language created by Guido van Rossum and first released in 1991. Python emphasizes code readability with the use of significant indentation and supports multiple programming paradigms, including structured, object-oriented, and functional programming."
+  },
+  {
+    "id": "KB-004",
+    "source": "Reserve Bank of India (RBI) \u2014 Currency & Monetary History",
+    "date": "2025-04-01",
+    "text": "The Reserve Bank of India was established on April 1, 1935, in accordance with the provisions of the Reserve Bank of India Act, 1934. Originally privately owned, it was nationalized in 1949 and its central office is permanently situated in Mumbai."
+  },
+  {
+    "id": "KB-005",
+    "source": "Transformer Architecture Paper \u2014 Vaswani et al. (NeurIPS 2017)",
+    "date": "2017-06-12",
+    "text": "The Transformer neural network architecture was introduced in 2017 by Vaswani et al. in the paper Attention Is All You Need. It dispenses with recurrence and convolutions entirely, relying solely on self-attention mechanisms to model sequence dependencies."
+  },
+  {
+    "id": "KB-006",
+    "source": "ISRO \u2014 Chandrayaan-3 Mission Summary",
+    "date": "2023-08-23",
+    "text": "Chandrayaan-3 is the third lunar exploration mission by the Indian Space Research Organisation (ISRO). Its Vikram lander and Pragyan rover successfully touched down near the lunar south pole on 23 August 2023, making India the fourth country to achieve a soft landing on the Moon."
+  }
+]
